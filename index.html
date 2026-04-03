@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;family=Noto+Serif:wght@700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#474746",
+                    "on-primary-fixed-variant": "#920022",
+                    "on-primary": "#680015",
+                    "on-secondary-fixed-variant": "#454747",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "on-secondary-container": "#b4b5b5",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-bright": "#393939",
+                    "on-error-container": "#ffdad6",
+                    "secondary-container": "#454747",
+                    "tertiary": "#c8c6c5",
+                    "on-tertiary-container": "#f6f3f3",
+                    "error-container": "#93000a",
+                    "surface-tint": "#ffb3b3",
+                    "tertiary-fixed": "#e5e2e1",
+                    "inverse-surface": "#e2e2e2",
+                    "error": "#ffb4ab",
+                    "primary-fixed-dim": "#ffb3b3",
+                    "surface-container-low": "#1b1b1b",
+                    "on-secondary": "#2f3131",
+                    "primary-container": "#dc143c",
+                    "surface-container": "#1f1f1f",
+                    "secondary-fixed": "#e2e2e2",
+                    "outline-variant": "#5c3f3f",
+                    "surface-container-highest": "#353535",
+                    "primary": "#ffb3b3",
+                    "surface-container-high": "#2a2a2a",
+                    "on-surface": "#e2e2e2",
+                    "tertiary-container": "#706f6f",
+                    "on-surface-variant": "#e6bdbc",
+                    "surface": "#131313",
+                    "surface-variant": "#353535",
+                    "on-primary-fixed": "#40000a",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "outline": "#ac8888",
+                    "on-error": "#690005",
+                    "primary-fixed": "#ffdad9",
+                    "inverse-on-surface": "#303030",
+                    "background": "#131313",
+                    "on-tertiary-fixed": "#1c1b1b",
+                    "inverse-primary": "#bf0030",
+                    "on-primary-container": "#fff1f0",
+                    "secondary": "#c6c6c7",
+                    "on-background": "#e2e2e2",
+                    "surface-dim": "#131313",
+                    "on-tertiary": "#313030",
+                    "secondary-fixed-dim": "#c6c6c7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0px",
+                    "lg": "0px",
+                    "xl": "0px",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-kerning { letter-spacing: -0.02em; }
+        .technical-label { letter-spacing: 0.1em; }
+        .glass-noir {
+            background: rgba(53, 53, 53, 0.4);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 border-none bg-[#1b1b1b] flex justify-between items-center px-8 py-6 w-full">
+<div class="text-2xl font-black text-[#DC143C] tracking-[-0.02em]">THE NOIR EDITORIAL</div>
+<div class="hidden md:flex gap-12 items-center">
+<a class="font-['Noto_Serif'] font-bold tracking-tighter uppercase text-[#e2e2e2] hover:text-[#ffb3b3] transition-colors duration-200" href="#">MEN</a>
+<a class="font-['Noto_Serif'] font-bold tracking-tighter uppercase text-[#e2e2e2] hover:text-[#ffb3b3] transition-colors duration-200" href="#">WOMEN</a>
+<a class="font-['Noto_Serif'] font-bold tracking-tighter uppercase text-[#e2e2e2] hover:text-[#ffb3b3] transition-colors duration-200" href="#">BRANDS</a>
+<a class="font-['Noto_Serif'] font-bold tracking-tighter uppercase text-[#e2e2e2] hover:text-[#ffb3b3] transition-colors duration-200" href="#">CATALOG</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-[#e2e2e2] hover:text-[#ffb3b3] transition-colors">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="text-[#e2e2e2] hover:text-[#ffb3b3] transition-colors">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative h-[921px] w-full overflow-hidden bg-surface-container-lowest">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover opacity-80" data-alt="high-fashion editorial photography of a model in avant-garde black streetwear against a brutalist concrete background with dramatic shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMefpmYCWM46as4uNpAr8PwyzZZQa3ScABbBF4-YVqeYt5iR1JwsxEVuoWmu3mqJHtEeFtr6Ni1OwPBUA2Su66dqbeytXzMpCGAz2pZOKEk1c2goTO72j-_aQBRmsMZh7gSvVF6qYjxCHXPDTL5iUN4GulO6UnpGTPemA_zQn3OcVmhbzsztC-rF1SrdrBxGuW32pf1_HVsngg52YuPQvpm3hXm4Hno8ghLdQzmHDPRr0FHt0MPMiGZOjuDTw5S0FMLQdEsg3w9Tqz"/>
+</div>
+<div class="relative z-10 h-full flex flex-col justify-center px-8 md:px-16">
+<div class="max-w-4xl">
+<p class="font-label technical-label text-primary uppercase font-bold mb-4">ESTABLISHED MMXXIV</p>
+<h1 class="font-headline text-6xl md:text-8xl editorial-kerning font-black text-on-background leading-tight">
+                        CURATED RARE FINDS, <br/>
+<span class="text-primary-container">REDIRECTED TO YOU.</span>
+</h1>
+<div class="mt-12 flex flex-col md:flex-row gap-6">
+<button class="bg-primary-container text-on-primary-container px-12 py-5 font-label font-bold technical-label uppercase active:scale-95 transition-transform hover:bg-primary transition-colors">
+                            EXPLORE COLLECTIONS
+                        </button>
+<div class="glass-noir p-6 max-w-sm">
+<p class="text-on-surface-variant font-body text-sm leading-relaxed">
+                                THE NOIR EDITORIAL operates as a curated filter for the global luxury secondary market. Every artifact is verified by our network of partner ateliers.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- New Arrivals Section -->
+<section class="py-32 px-8 bg-surface">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="font-headline text-4xl editorial-kerning uppercase">New Arrivals</h2>
+<p class="text-primary technical-label mt-2 uppercase text-xs">JUST ARCHIVED / WEEK 42</p>
+</div>
+<button class="border-b border-outline text-sm technical-label hover:text-primary transition-colors">VIEW ALL DROPS</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Product Card 1 -->
+<div class="group relative">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="studio product shot of a distressed oversized luxury hoodie in charcoal grey with intricate texture details on white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBo3UEJbkUMKAnUBQ5vlMTqpfZCWu01eWVrLV69taHRuVFM5jmN-LNERPf97LkiUmWZSz_gB3Sks1yXkotNKt_ia_rK2IvhNs4Il50GP7O4e5tciDYnblGQMrayrvdM7yU_EeFZhe8yuwmWk9Fg69ky6xhEW6LYFrbqU_EdeUkF7H7UiMA3lKpixNgNQHxwoxphvtkL3axWGndl8qGqSOtmGCdlYQ83-Eay-MjmTDcsTYMWuNazP3M2wBdhTsDpMCjOfgDVldUFNSDt"/>
+<div class="absolute bottom-4 right-4 glass-noir px-3 py-1">
+<span class="text-[10px] font-label technical-label text-on-surface">© RICK OWENS</span>
+</div>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl text-on-background">GIMP HOODIE</h3>
+<p class="text-sm text-on-surface-variant mt-1 font-body">DRKSHDW ARCHIVE</p>
+</div>
+<p class="font-label font-bold text-primary">$1,240</p>
+</div>
+<button class="mt-6 w-full bg-surface-container-highest text-on-surface px-8 py-4 font-label font-bold technical-label uppercase hover:bg-primary-container hover:text-on-primary-container transition-colors">
+                        VIEW ON SSENSE
+                    </button>
+</div>
+<!-- Product Card 2 -->
+<div class="group relative">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="minimalist product photography of structured black avant-garde trousers draped on a invisible mannequin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0L476j7Yz7n6dJGKZhwM8B-AjCoh1I4hdHiwNs6QhrSlnKtw0SpgnSnj60JWXt30csdbKwXVREpxoj8XIzajTMDWmGi9OR4XzJyVfnYx3f6iGLdvgicKGCS_ThJabW2AQjnBiz2ihMM0QS4O9Xz6hfz011RaByc__lZR_iK770smfw6CZLql7kyLnbVsaAvGYHCf81KAVXG9W382ggTXuS24bpIXqsFRfcrkHTUP42Y1pxgEjwtankXRQa81tJJKeyf_BHIKWazb_"/>
+<div class="absolute bottom-4 right-4 glass-noir px-3 py-1">
+<span class="text-[10px] font-label technical-label text-on-surface">© YOHJI YAMAMOTO</span>
+</div>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl text-on-background">CROW PANTS</h3>
+<p class="text-sm text-on-surface-variant mt-1 font-body">POUR HOMME</p>
+</div>
+<p class="font-label font-bold text-primary">$890</p>
+</div>
+<button class="mt-6 w-full bg-surface-container-highest text-on-surface px-8 py-4 font-label font-bold technical-label uppercase hover:bg-primary-container hover:text-on-primary-container transition-colors">
+                        VIEW ON FARFETCH
+                    </button>
+</div>
+<!-- Product Card 3 -->
+<div class="group relative">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden">
+<img alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="luxury designer sneakers with translucent soles and futuristic design elements in a monochromatic black colorway" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrW3oksoQXbm93d8MlBJg5L5lhZfVal0NKZrSGOvvMWcXuUAdAnqUWwtb8PiFqa0jisWNOqybDKOQb7mugZ1xPta5rKqF2epSUI85ycOstRLXgoSrBnxiDkHq6on-Aq2HUz9ot3ZR-k30vfoBW4KB8cKcnaM7yLmYRwVDLylTQvdiC45EeOWjtRI6t5Hd9wwcSk5pbm9NdvdMAen7S5RtygNtYFTOdOeOt7EdmYVPCCoZOYi5Ntdc1W9__d_jGPklfNTg3eHClk6jx"/>
+<div class="absolute bottom-4 right-4 glass-noir px-3 py-1">
+<span class="text-[10px] font-label technical-label text-on-surface">© MAISON MARGIELA</span>
+</div>
+</div>
+<div class="mt-6 flex justify-between items-start">
+<div>
+<h3 class="font-headline text-xl text-on-background">FUSION SNEAKER</h3>
+<p class="text-sm text-on-surface-variant mt-1 font-body">ARTISANAL SERIES</p>
+</div>
+<p class="font-label font-bold text-primary">$1,645</p>
+</div>
+<button class="mt-6 w-full bg-surface-container-highest text-on-surface px-8 py-4 font-label font-bold technical-label uppercase hover:bg-primary-container hover:text-on-primary-container transition-colors">
+                        VIEW ON MYTHERESA
+                    </button>
+</div>
+</div>
+</section>
+<!-- Promotional Disclaimer Section -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-6xl mx-auto px-8 grid md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline text-4xl editorial-kerning uppercase leading-tight">A Curation for the <br/><span class="text-primary">Discerning Collector</span></h2>
+</div>
+<div class="border-l border-outline-variant pl-12">
+<p class="font-body text-on-surface-variant leading-loose mb-6">
+                        THE NOIR EDITORIAL is a digital showroom and promotional platform. We do not stock inventory or manage fulfillment. Our purpose is to discover and direct you to rare garments hosted on authorized global retail partners.
+                    </p>
+<p class="font-label technical-label text-[10px] text-primary uppercase">AFFILIATE PARTNERSHIP NOTICE: PURCHASES VIA OUR REDIRECTS MAY GENERATE A COMMISSION FOR THE EDITORIAL AT NO EXTRA COST TO YOU.</p>
+</div>
+</div>
+</section>
+<!-- Asymmetric Trending Section -->
+<section class="py-32 px-8 overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Trending Him -->
+<div class="lg:col-span-7 flex flex-col">
+<div class="relative">
+<h2 class="font-headline text-7xl md:text-9xl opacity-10 absolute -top-12 -left-4 pointer-events-none select-none">HIM</h2>
+<div class="flex items-center gap-4 mb-8">
+<span class="h-[1px] w-12 bg-primary"></span>
+<span class="technical-label text-xs uppercase font-bold">Trending For Him</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="aspect-[4/5] bg-surface-container-highest overflow-hidden">
+<img alt="" class="w-full h-full object-cover grayscale" data-alt="high fashion male model in structural black overcoat with sharp lapels and dark lighting environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANKzPk-Kp_NI0bLPkyIXX53HKlBPmS9Q6MzKKEmJTnEPyW0UI_SvlazgULwP2MvwYWGmCX4ookpQiUOUG1n9quvpfd7s-mZVf-GrPHgBVTCGiyPju6SdqI7vODZLw5XU37lVcp67MkWR6Qwm2vv7yOmNqjPrD1OvIDbfmFKHsm7NW4ikl16I5bS4-N5uX_jm12gBSh8peR_XGLio0MQ_xOJx9NLhUP4B-A00ynxKyyb4kIAknOr9xJEb19sJVL6BE2Rpao2RaMo14k"/>
+</div>
+<div class="flex flex-col justify-center">
+<p class="font-headline text-2xl uppercase mb-4">The Architect's <br/>Silhouette</p>
+<p class="text-sm text-on-surface-variant mb-8 font-body">Structured outerwear and geometric accessories dominate this season's masculine curation.</p>
+<button class="w-fit border-b-2 border-primary-container pb-1 technical-label text-sm font-bold uppercase hover:text-primary transition-colors">DISCOVER FOR HIM</button>
+</div>
+</div>
+</div>
+<!-- Trending Her -->
+<div class="lg:col-span-5 flex flex-col justify-end pt-24 lg:pt-0">
+<div class="flex flex-col">
+<div class="flex items-center gap-4 mb-8">
+<span class="technical-label text-xs uppercase font-bold">Trending For Her</span>
+<span class="h-[1px] w-12 bg-primary"></span>
+</div>
+<div class="aspect-[3/4] bg-surface-container-highest overflow-hidden mb-8">
+<img alt="" class="w-full h-full object-cover" data-alt="editorial shot of female model wearing flowing black silk dress with high-contrast studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB18pDil2EBwYX6ysY6UIWFMyaQKAHe0N348iLqHOl_9WlSKR-aM0UXpcmEgn2w1Bvk2uwcE9gfL1Yx889PALkBaAw6wznN12M9IV-NhbFeUwnhUKI7e6p7xrFGzF-9taVFjsc97vvWdwfuFeQdzViSYd2TYBp7T2PfrLQzlHQ4Nj066rl6Th7gbxsJbd-o66aqHUE5OxDY20LiyJOz2Wj4AxwLCD81B5S8_HupM1lQ8lZ35iAwho-2cEm2LX5NqwfpSewpGpE6Qzo9"/>
+</div>
+<h2 class="font-headline text-3xl uppercase mb-4">Noir Femininity</h2>
+<p class="text-sm text-on-surface-variant mb-8 font-body">Fluidity meets industrial hardware. Explore the new feminine avant-garde.</p>
+<button class="w-fit border-b-2 border-primary-container pb-1 technical-label text-sm font-bold uppercase hover:text-primary transition-colors">DISCOVER FOR HER</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Footer-top -->
+<section class="py-32 px-8 bg-surface-container-lowest flex flex-col items-center text-center">
+<h2 class="font-headline text-5xl editorial-kerning uppercase mb-6">Join the Registry</h2>
+<p class="text-on-surface-variant max-w-lg mb-12 font-body">Subscribers receive immediate alerts for archival restocks and private collection redirects.</p>
+<div class="w-full max-w-md flex flex-col gap-4">
+<input class="bg-transparent border-t-0 border-x-0 border-b border-outline text-on-background focus:ring-0 focus:border-primary-container technical-label p-4 text-center" placeholder="EMAIL ADDRESS" type="email"/>
+<button class="bg-primary-container text-on-primary-container py-5 font-label font-bold technical-label uppercase hover:bg-primary transition-colors">SUBSCRIBE</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0e0e0e] flex flex-col items-center gap-8 py-16 px-8 w-full">
+<div class="text-[#e2e2e2] font-black text-3xl tracking-tighter uppercase">THE NOIR EDITORIAL</div>
+<div class="flex flex-wrap justify-center gap-10">
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest leading-relaxed text-[#353535] hover:text-[#e2e2e2] transition-colors" href="#">DISCLAIMER</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest leading-relaxed text-[#353535] hover:text-[#e2e2e2] transition-colors" href="#">ABOUT</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest leading-relaxed text-[#353535] hover:text-[#e2e2e2] transition-colors" href="#">PRIVACY</a>
+<a class="font-['Inter'] text-[10px] uppercase tracking-widest leading-relaxed text-[#353535] hover:text-[#e2e2e2] transition-colors" href="#">CONTACT</a>
+</div>
+<div class="max-w-4xl text-center">
+<p class="font-['Inter'] text-[10px] uppercase tracking-widest leading-relaxed text-[#353535]">
+                © 2024 THE NOIR EDITORIAL. ALL RIGHTS RESERVED. AFFILIATE DISCLOSURE: WE MAY EARN A COMMISSION ON PURCHASES MADE THROUGH OUR LINKS.
+            </p>
+</div>
+<div class="flex gap-6 mt-4">
+<span class="material-symbols-outlined text-[#353535] hover:text-primary transition-colors cursor-pointer" data-icon="share">share</span>
+<span class="material-symbols-outlined text-[#353535] hover:text-primary transition-colors cursor-pointer" data-icon="location_on">location_on</span>
+</div>
+</footer>
+</body></html>
